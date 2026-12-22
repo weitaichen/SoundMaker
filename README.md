@@ -1,5 +1,10 @@
 # 曲匠 AI — 一句話做一首歌
 
+<p align="center">
+  <a href="media/intro.mp4"><img src="media/intro.webp" width="840" alt="輸入一句話、按下生成，變成一首可以播放和下載的歌"></a><br>
+  <sub>配樂是 repo 內的範例曲，用內建合成器做的純音樂；開啟 ACE-Step 才有人聲。點圖看有聲音的完整影片。</sub>
+</p>
+
 網站放在 Vercel；真正「作曲」的是你自己的電腦：**Claude（用你的 Claude 訂閱）寫詞作曲 → ACE-Step 1.5 在你的顯示卡上唱出來 → MP3 上傳到 Vercel Blob → 網頁上播放、下載。**
 介面參考 [Mureka](https://www.mureka.ai/)：簡易／自訂兩種模式、我的作品清單、底部播放器、每次生成兩個版本。
 
