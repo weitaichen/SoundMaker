@@ -1,7 +1,7 @@
 # 曲匠 AI — 一句話做一首歌
 
 <p align="center">
-  <a href="media/intro.mp4"><img src="media/intro.webp" width="840" alt="輸入一句話、按下生成，變成一首可以播放和下載的歌"></a><br>
+  <a href="https://cdn.jsdelivr.net/gh/weitaichen/SoundMaker@main/media/intro.mp4"><img src="media/intro.webp" width="840" alt="輸入一句話、按下生成，變成一首可以播放和下載的歌"></a><br>
   <sub>配樂是 repo 內的範例曲，用內建合成器做的純音樂；開啟 ACE-Step 才有人聲。點圖看有聲音的完整影片。</sub>
 </p>
 
